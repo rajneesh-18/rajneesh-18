@@ -54,7 +54,7 @@ See all of them on [my portfolio](https://rajneeshdojo.vercel.app).
 | [eddiejaoude/CodeReel](https://github.com/eddiejaoude/CodeReel/pull/30) | A color picker for the style panel |
 | [github-readme-blog-cards](https://github.com/Ritika-Agrawal811/github-readme-blog-cards/pull/24) | A new card theme |
 
-[See all my merged pull requests](https://github.com/search?q=author%3Arajneesh-18+is%3Apr+is%3Amerged+-user%3Arajneesh-18&type=pullrequests)
+[See all my merged pull requests](https://github.com/search?q=author%3Arajneesh-18+is%3Apr+is%3Amerged+is%3Apublic+-user%3Arajneesh-18&type=pullrequests)
 
 ## Tech I use
 
