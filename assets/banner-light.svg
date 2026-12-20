@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Rajneesh Maurya, full-stack and AI developer">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.l{opacity:0;animation:in .4s ease-out forwards}
+.a{animation-delay:.3s}.b{animation-delay:.9s}.c{animation-delay:1.5s}.d{animation-delay:2.1s}
+.k{animation:bl 1.1s steps(1) infinite}
+@keyframes in{to{opacity:1}}@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l{opacity:1;animation:none}.k{animation:none}}
+</style>
+<rect x="1" y="1" width="1198" height="298" rx="16" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/>
+<text class="s" x="56" y="122" font-size="56" font-weight="700" fill="#1f2328">Rajneesh Maurya</text>
+<text class="s" x="56" y="170" font-size="27" fill="#0969da">Full-stack &amp; AI developer</text>
+<text class="s" x="56" y="218" font-size="21" fill="#59636e">I build products, ship them, and keep them live.</text>
+<rect x="690" y="44" width="462" height="212" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g class="m" font-size="18" fill="#1f2328">
+<text class="l a" x="716" y="90"><tspan fill="#0969da">$</tspan> git push origin main</text>
+<text class="l b" x="716" y="126" fill="#59636e">tests    <tspan fill="#1a7f37">passed</tspan></text>
+<text class="l c" x="716" y="162" fill="#59636e">review   <tspan fill="#1a7f37">approved</tspan></text>
+<text class="l d" x="716" y="198" fill="#59636e">deploy   <tspan fill="#1a7f37">live</tspan></text>
+<text x="716" y="234"><tspan fill="#0969da">$</tspan></text><rect class="k" x="736" y="218" width="10" height="20" fill="#1f2328"/>
+</g></svg>
