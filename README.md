@@ -11,6 +11,7 @@
   <a href="https://www.linkedin.com/in/rajneeshdojo/"><img src="https://img.shields.io/badge/LinkedIn-rajneeshdojo-0A66C2?style=for-the-badge" alt="LinkedIn: rajneeshdojo"></a>
   <a href="https://x.com/xrajneeshdojo"><img src="https://img.shields.io/badge/X-xrajneeshdojo-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: xrajneeshdojo"></a>
   <a href="https://www.youtube.com/@rajneeshdojo"><img src="https://img.shields.io/badge/YouTube-rajneeshdojo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube: rajneeshdojo"></a>
+  <img src="https://komarev.com/ghpvc/?username=rajneesh-18&label=Profile%20views&color=0969DA&style=for-the-badge" alt="Profile views">
 </p>
 
 ## What I'm doing now
